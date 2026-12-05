@@ -1,4 +1,5 @@
-# Ex07 Smiley Drawing using HTML5 Canvas
+# EX 07 - JavaScript Drawing Application
+
 ## Date: 05-12-2026
 ## AIM
 
