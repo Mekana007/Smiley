@@ -1,0 +1,45 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e3eff8;
+    text-align: center;
+    margin: 30px;
+}
+
+h1 {
+    color: #345b80;
+}
+
+.toolbar {
+    background-color: white;
+    padding: 15px;
+    margin: 20px auto;
+    max-width: 770px;
+    border-radius: 8px;
+}
+
+select, input, button {
+    padding: 7px;
+    margin: 5px;
+}
+
+button {
+    background-color: #548abb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #345b80;
+}
+
+canvas {
+    background-color: white;
+    outline: 2px solid #9ab5cd;
+    border-radius: 5px;
+    max-width: 100%;
+    cursor: crosshair;
+    touch-action: none;
+}
