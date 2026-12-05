@@ -211,4 +211,4 @@ function clearCanvas() {
 
 
 ## RESULT
-Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
+Thus the program for creating Drawing application using HTML Canvas, CSS, and JavaScript is successfully executed.
